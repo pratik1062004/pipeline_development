@@ -1,0 +1,6 @@
+Age,Salary,City,Purchased
+25,50000,Pune,Yes
+30,NaN,Mumbai,No
+NaN,45000,Delhi,Yes
+32,52000,Kolkata,Yes
+40,45000,NaN,No
